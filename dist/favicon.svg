@@ -1,0 +1,5 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="24,3 29,17 44,17 32,26 37,40 24,32 11,40 16,26 4,17 19,17" fill="#f5c400" stroke="#1a4731" stroke-width="1.5"/>
+  <circle cx="24" cy="24" r="7" fill="#1a4731"/>
+  <text x="24" y="28" text-anchor="middle" font-size="9" font-weight="bold" fill="#f5c400" font-family="Arial, sans-serif">A</text>
+</svg>
